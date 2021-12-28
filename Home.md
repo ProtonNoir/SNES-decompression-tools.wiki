@@ -1,4 +1,4 @@
-### Welcome to the SNES-decompression-tools wiki!
+### Welcome to SNES games compression wiki!
 
 [Developers](Developers)
 

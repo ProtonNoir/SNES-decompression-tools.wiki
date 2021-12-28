@@ -2,4 +2,4 @@
 
 [Developers](Developers)
 
-[Games](https://github.com/ProtonNoir/SNES-decompression-tools/wiki/Games)
+[Games](Games)

@@ -1,1 +1,3 @@
-### List of developers
+### List of SNES developers
+
+[ASCII Corporation](ASCII Corporation)

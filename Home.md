@@ -1,1 +1,1 @@
-Welcome to the SNES-decompression-tools wiki!
+### Welcome to the SNES-decompression-tools wiki!

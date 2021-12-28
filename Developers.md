@@ -1,1 +1,1 @@
-Game developers list
+### List of developers
